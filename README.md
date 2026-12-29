@@ -1,0 +1,61 @@
+# URU DESIGN | 우르 — 공식 홈페이지
+
+GitHub Pages용 정적 홈페이지입니다. 빌드 도구 없이 HTML·CSS·최소 JS만으로 동작합니다.
+
+- **배포 주소(확정)**: https://urudesign.github.io/
+- **저장소**: `urudesign/urudesign.github.io` (public, `main` 브랜치 루트 `/` 배포)
+
+## 폴더 구조
+
+```
+uru_homepage/
+├── index.html            메인 페이지 (SEO 메타·JSON-LD 포함)
+├── 404.html              GitHub Pages 404 페이지
+├── robots.txt            검색 로봇 허용 + sitemap 위치
+├── sitemap.xml           사이트맵
+├── .nojekyll             Jekyll 변환 없이 정적 파일 그대로 배포
+├── css/style.css         스타일 (딥 포레스트 그린 · 웜 아이보리 · 크림슨 · 브론즈)
+├── js/main.js            헤더 스크롤 상태 · 모바일 메뉴 · 등장 애니메이션
+└── assets/
+    ├── logo-uru-cream.png      헤더용 'uru' 마크 (밝은 색)
+    ├── logo-full-cream.png     푸터·소셜 이미지용 전체 로고
+    ├── logo-full-deepgreen.png (밝은 배경용 예비 로고)
+    ├── favicon.ico / favicon.png / apple-touch-icon.png
+    ├── og-image.jpg            1200×630 Open Graph 이미지
+    ├── pattern-blueprint.svg   배경 설계도 패턴
+    └── photos/
+        ├── tanbang-lobby.jpg · tanbang-partition.jpg · tanbang-group-studio.jpg
+        ├── tanbang-group-room.jpg · tanbang-private-room.jpg   (탄방동 필라테스)
+        └── cafe-main.jpg · cafe-night.jpg · cafe-wall.jpg      (관평동 브런치 카페)
+```
+
+## 수정·업데이트 방법
+
+1. 저장소를 클론하거나 이 폴더의 파일을 그대로 `urudesign/urudesign.github.io` 저장소에 푸시합니다.
+   ```bash
+   git clone https://github.com/urudesign/urudesign.github.io.git
+   cp -r documents/uru_homepage/. urudesign.github.io/
+   cd urudesign.github.io && git add -A && git commit -m "Update homepage" && git push
+   ```
+2. 푸시 후 1~2분 안에 GitHub Pages가 자동으로 다시 배포합니다 (`Actions` 또는 `Settings → Pages`에서 상태 확인).
+
+## 주소(URL) 관련
+
+모든 절대 주소는 `https://urudesign.github.io/` 기준으로 맞춰져 있습니다.
+주소가 바뀌면 아래 파일에서 `https://urudesign.github.io/` 를 찾아 새 주소로 바꿉니다.
+
+- `index.html` — canonical, og:url, og:image, twitter:image, JSON-LD
+- `robots.txt`, `sitemap.xml`
+
+## 사진·콘텐츠 교체 시 주의
+
+- 사진은 `assets/photos/` 에 같은 파일명으로 덮어쓰면 바로 반영됩니다. 교체한 사진은 `width`/`height` 도 함께 맞춰 주세요.
+- 개인정보(집 주소, 생년월일, 사업자등록번호, 전화번호)는 페이지에 넣지 않습니다.
+- 문의 경로는 인스타그램 DM(@urudesign_ · https://www.instagram.com/urudesign_/), 이메일(urudesign@naver.com), 티스토리 방명록·댓글입니다.
+- 관평동 브런치 카페는 운영을 마친 매장이라 본문에서 상호를 쓰지 않고 〈관평동 브런치 카페〉 시공 아카이브로 소개합니다. (간판이 나오는 사진은 사용하지 않음)
+
+## SEO 체크리스트 (배포 후)
+
+- [ ] Google Search Console에 `https://urudesign.github.io/` 속성 추가 → 소유 확인 → `sitemap.xml` 제출
+- [ ] 네이버 서치어드바이저에 사이트 추가 → 소유 확인 → `sitemap.xml` 제출
+- [ ] 카카오톡·인스타그램 링크 미리보기(OG 이미지) 확인
