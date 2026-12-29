@@ -1448,7 +1448,7 @@ a.ep:hover {
 
 .contact-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 16px;
   margin-top: 54px;
 }
@@ -1464,10 +1464,25 @@ a.ep:hover {
   text-decoration: none;
   transition: background 0.3s, border-color 0.3s, transform 0.3s var(--ease);
 }
+/* 5-card bento: top row 2 wide (Phone · Email), bottom row 3 (Instagram · YouTube · Tistory) */
+.contact-card--feature { grid-column: span 3; }
+.contact-card--half { grid-column: span 2; }
+.contact-card--primary {
+  border-color: rgba(242, 160, 60, 0.55);
+  background:
+    radial-gradient(440px 220px at 100% 0%, rgba(242, 160, 60, 0.24), transparent 70%),
+    rgba(46, 11, 14, 0.86);
+}
 .contact-card:hover {
   background: rgba(58, 15, 20, 0.85);
   border-color: var(--gold-2);
   transform: translateY(-3px);
+}
+.contact-card--primary:hover {
+  border-color: var(--sun);
+  background:
+    radial-gradient(440px 220px at 100% 0%, rgba(242, 160, 60, 0.32), transparent 70%),
+    rgba(72, 20, 24, 0.92);
 }
 .contact-card .ico {
   width: 26px;
@@ -1507,6 +1522,14 @@ a.ep:hover {
 }
 .contact-card:hover .go { color: var(--gold-2); transform: translate(3px, -3px); }
 
+/* per-variant overrides sit after the base .contact-card rules so they win */
+.contact-card--feature { padding: 40px 36px 38px; }
+.contact-card--feature .ico { width: 30px; height: 30px; margin-bottom: 20px; }
+.contact-card--feature .value { font-size: clamp(1.34rem, 1.9vw, 1.58rem); }
+.contact-card--primary .ico { color: var(--sun); }
+.contact-card--primary .value { color: var(--gold-2); letter-spacing: 0.02em; }
+.contact-card--primary:hover .go { color: var(--sun); }
+
 .contact-note {
   margin: 30px 0 0;
   text-align: center;
@@ -1514,6 +1537,8 @@ a.ep:hover {
   font-size: 0.82rem;
   font-weight: 300;
   letter-spacing: 0.02em;
+  word-break: keep-all;
+  text-wrap: balance;
 }
 
 /* --------------------------------------------------------------------------
@@ -1650,7 +1675,11 @@ a.ep:hover {
 
   .archive-grid { grid-template-columns: 1fr; gap: 56px; }
   .contact { padding: 96px 0 88px; }
-  .contact-grid { grid-template-columns: 1fr; }
+  .contact-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .contact-card--feature, .contact-card--half { grid-column: auto; }
+  .contact-card--half:last-child { grid-column: 1 / -1; }
+  .contact-card--feature { padding: 34px 28px 32px; }
+  .contact-card--feature .value { font-size: 1.32rem; }
 
   .arc { margin-top: 8px; padding-top: 56px; }
   .arc-head { align-items: flex-start; margin-bottom: 30px; }
@@ -1716,7 +1745,11 @@ a.ep:hover {
   .ep-status { grid-column: 2; justify-self: start; }
   .ep-title { font-size: 1.04rem; }
 
-  .contact-card { padding: 28px 24px 26px; }
+  .contact-grid { grid-template-columns: 1fr; gap: 12px; }
+  .contact-card, .contact-card--feature { padding: 28px 24px 26px; }
+  .contact-card--feature .ico { width: 26px; height: 26px; margin-bottom: 16px; }
+  .contact-card--feature .value { font-size: 1.34rem; }
+  .contact-card--half:last-child { grid-column: auto; }
   .contact-card .go { right: 22px; top: 26px; }
 
   .footer-top { flex-direction: column; gap: 30px; }

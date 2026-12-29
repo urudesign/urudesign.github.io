@@ -68,8 +68,8 @@ uru_homepage/
 ## 사진·콘텐츠 교체 시 주의
 
 - 사진은 `assets/photos/` 에 같은 파일명으로 덮어쓰면 바로 반영됩니다. 교체한 사진은 `width`/`height` 도 함께 맞춰 주세요.
-- 개인정보(집 주소, 생년월일, 사업자등록번호, 전화번호)는 페이지에 넣지 않습니다.
-- 문의 경로는 인스타그램 DM(@urudesign_ · https://www.instagram.com/urudesign_/), 이메일(urudesign@naver.com), 티스토리 방명록·댓글입니다.
+- 개인정보(집 주소, 생년월일, 사업자등록번호)는 페이지에 넣지 않습니다. (전화번호 010-3626-7334 는 대표 승인으로 문의하기 카드와 JSON-LD 에만 게재합니다.)
+- 문의 경로는 전화(010-3626-7334 · tel:01036267334), 이메일(urudesign@naver.com), 인스타그램 DM(@urudesign_ · https://www.instagram.com/urudesign_/), 유튜브(@urudesign · https://www.youtube.com/@urudesign), 티스토리 방명록·댓글입니다.
 - 관평동 브런치 카페는 운영을 마친 매장이라 본문에서 상호를 쓰지 않고 〈관평동 브런치 카페〉 시공 아카이브로 소개합니다.
 
 ## 시공 아카이브 10선 (업종 필터 · 라이트박스) 수정 방법
