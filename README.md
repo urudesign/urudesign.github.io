@@ -31,6 +31,21 @@ uru_homepage/
 
 ## 수정·업데이트 방법
 
+### 처음 배포할 때 (저장소가 아직 없을 때)
+
+1. GitHub에서 `urudesign` 계정으로 로그인 → **+ → New repository** → 이름 **`urudesign.github.io`**, **Public** → **Create repository**
+2. 이 폴더의 파일을 그 저장소에 푸시합니다.
+   ```bash
+   git clone https://github.com/urudesign/urudesign.github.io.git
+   cp -r documents/uru_homepage/. urudesign.github.io/
+   cd urudesign.github.io && git add -A && git commit -m "URU DESIGN | 우르 공식 홈페이지" && git push -u origin main
+   ```
+3. **Settings → Pages → Build and deployment**: Source `Deploy from a branch`, Branch `main` / `/ (root)` → **Save**
+   (사용자 사이트 `<계정>.github.io`는 첫 푸시 후 자동으로 설정되는 경우도 있습니다.)
+4. 1~2분 뒤 https://urudesign.github.io/ 접속 확인
+
+### 이미 배포된 뒤 수정할 때
+
 1. 저장소를 클론하거나 이 폴더의 파일을 그대로 `urudesign/urudesign.github.io` 저장소에 푸시합니다.
    ```bash
    git clone https://github.com/urudesign/urudesign.github.io.git
