@@ -27,7 +27,8 @@ uru_homepage/
     └── photos/
         ├── tanbang-lobby.jpg · tanbang-partition.jpg · tanbang-group-studio.jpg
         ├── tanbang-group-room.jpg · tanbang-private-room.jpg   (탄방동 필라테스)
-        └── cafe-main.jpg · cafe-night.jpg · cafe-wall.jpg      (관평동 브런치 카페)
+        ├── cafe-main.jpg · cafe-night.jpg · cafe-wall.jpg      (관평동 브런치 카페)
+        └── archive/archive_{번호}_{업종}_{순번}.jpg  시공 아카이브 10선 (상호 없는 내부 컷 · 긴 변 1280px)
 ```
 
 ## 수정·업데이트 방법
@@ -69,6 +70,16 @@ uru_homepage/
 - 개인정보(집 주소, 생년월일, 사업자등록번호, 전화번호)는 페이지에 넣지 않습니다.
 - 문의 경로는 인스타그램 DM(@urudesign_ · https://www.instagram.com/urudesign_/), 이메일(urudesign@naver.com), 티스토리 방명록·댓글입니다.
 - 관평동 브런치 카페는 운영을 마친 매장이라 본문에서 상호를 쓰지 않고 〈관평동 브런치 카페〉 시공 아카이브로 소개합니다. (간판이 나오는 사진은 사용하지 않음)
+
+## 시공 아카이브 10선 (업종 필터 · 라이트박스) 수정 방법
+
+- 위치: `index.html` 의 `#site-archive` 블록. 카드 1개 = `<li class="arc-cell" data-archive>` 1개입니다.
+- 카드 제목·설명·업종은 `data-title` / `data-cat-label` / `data-cat` 속성과 본문만 바꾸면 됩니다.
+- `data-cat` 코드: `cafe`(카페·베이커리) · `fitness`(피트니스·필라테스) · `beauty`(뷰티·미용실) · `office`(학원·오피스·쇼룸)
+- 카드를 지우거나 더하면 필터 탭의 `(개수)` 는 `js/main.js` 가 자동으로 다시 셉니다.
+- 사진을 더하려면 카드 안 `<template class="arc-more">` 에 `<img>` 한 줄을 추가하세요. 첫 사진은 카드 대표 이미지, 나머지는 라이트박스에서 넘겨 봅니다.
+- 사진 파일 규칙: `assets/photos/archive/archive_{현장번호}_{업종코드}_{순번}.jpg` · 긴 변 1280px · 품질 82 · EXIF 제거 · 파일명에 상호 금지.
+- 상호·로고·간판·인물 얼굴·차량번호가 보이는 사진은 올리지 않습니다.
 
 ## SEO 체크리스트 (배포 후)
 

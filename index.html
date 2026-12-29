@@ -478,6 +478,215 @@
           </div>
         </article>
 
+        <!-- ------------------------------------------------------------------
+             시공 아카이브 10선 — 업종 필터 · 라이트박스 (2027 크림슨 톤)
+             · 카드 1개 = <li class="arc-cell" data-archive> 블록 1개.
+             · 제목·설명·업종은 data-title / data-cat-label / data-cat 과 본문만 고치면 됩니다.
+             · 카드를 지우거나 더하면 필터 탭의 (개수)는 main.js 가 자동으로 다시 셉니다.
+             · 사진을 더하려면 <template class="arc-more"> 안에 <img> 한 줄을 추가.
+             · data-cat 코드: cafe(카페·베이커리) fitness(피트니스·필라테스) beauty(뷰티·미용실) office(학원·오피스·쇼룸)
+             ------------------------------------------------------------------ -->
+        <div class="arc" id="site-archive" aria-labelledby="arc-title">
+          <div class="arc-head reveal">
+            <div class="arc-head-copy">
+              <p class="arc-eyebrow">Construction Archive</p>
+              <h3 class="arc-title" id="arc-title">시공 아카이브 10선</h3>
+              <p class="arc-desc">대전 상가 시공 현장을 업종별로 모았습니다. 카드를 누르면 내부 사진을 크게 넘겨 볼 수 있습니다. 현장의 상호는 밝히지 않고, 공간의 기록만 담았습니다.</p>
+            </div>
+            <div class="arc-filter" role="group" aria-label="업종으로 거르기">
+              <button class="arc-tab is-active" type="button" data-filter="all" aria-pressed="true">전체 <span class="arc-tab-n">10</span></button>
+              <button class="arc-tab" type="button" data-filter="cafe" aria-pressed="false">카페·베이커리 <span class="arc-tab-n">2</span></button>
+              <button class="arc-tab" type="button" data-filter="fitness" aria-pressed="false">피트니스·필라테스 <span class="arc-tab-n">3</span></button>
+              <button class="arc-tab" type="button" data-filter="beauty" aria-pressed="false">뷰티·미용실 <span class="arc-tab-n">2</span></button>
+              <button class="arc-tab" type="button" data-filter="office" aria-pressed="false">학원·오피스·쇼룸 <span class="arc-tab-n">3</span></button>
+            </div>
+          </div>
+
+          <ul class="arc-grid" id="arc-grid">
+            <!-- [01] cafe · 카페·베이커리 · 플랜트월 카페 -->
+            <li class="arc-cell reveal" data-archive data-no="01" data-cat="cafe" data-cat-label="카페·베이커리" data-title="플랜트월 카페">
+              <button class="arc-card" type="button" aria-haspopup="dialog" aria-label="플랜트월 카페 — 사진 2장 크게 보기">
+                <span class="arc-media">
+                  <img src="assets/photos/archive/archive_01_cafe_01.jpg" width="1280" height="960" loading="lazy" alt="흰 벽면을 가득 채운 플랜트월과 원형 거울이 있는 카페 내부">
+                  <span class="arc-badge">카페·베이커리</span>
+                  <span class="arc-count" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.2"/></svg>2장</span>
+                </span>
+                <span class="arc-info">
+                  <span class="arc-no">01</span>
+                  <strong class="arc-name">플랜트월 카페</strong>
+                  <span class="arc-point">흰 벽면을 가득 채운 플랜트월과 라탄 가구</span>
+                </span>
+              </button>
+              <template class="arc-more">
+                <img src="assets/photos/archive/archive_01_cafe_02.jpg" width="960" height="1280" alt="플랜트월 앞 라탄 협탁과 작은 소품">
+              </template>
+            </li>
+            <!-- [02] beauty · 뷰티·미용실 · 아치형 뷰티·피부관리샵 -->
+            <li class="arc-cell reveal" data-archive data-no="02" data-cat="beauty" data-cat-label="뷰티·미용실" data-title="아치형 뷰티·피부관리샵">
+              <button class="arc-card" type="button" aria-haspopup="dialog" aria-label="아치형 뷰티·피부관리샵 — 사진 2장 크게 보기">
+                <span class="arc-media">
+                  <img src="assets/photos/archive/archive_02_beauty_01.jpg" width="720" height="1280" loading="lazy" alt="아치가 이어지는 복도와 전신 거울이 놓인 뷰티샵 내부">
+                  <span class="arc-badge">뷰티·미용실</span>
+                  <span class="arc-count" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.2"/></svg>2장</span>
+                </span>
+                <span class="arc-info">
+                  <span class="arc-no">02</span>
+                  <strong class="arc-name">아치형 뷰티·피부관리샵</strong>
+                  <span class="arc-point">반복되는 아치 동선과 화이트 라이트박스</span>
+                </span>
+              </button>
+              <template class="arc-more">
+                <img src="assets/photos/archive/archive_02_beauty_02.jpg" width="720" height="1280" alt="아치 도어가 달린 관리실과 천장 라이트">
+              </template>
+            </li>
+            <!-- [03] fitness · 피트니스·필라테스 · 통창 PT 스튜디오 -->
+            <li class="arc-cell reveal" data-archive data-no="03" data-cat="fitness" data-cat-label="피트니스·필라테스" data-title="통창 PT 스튜디오">
+              <button class="arc-card" type="button" aria-haspopup="dialog" aria-label="통창 PT 스튜디오 — 사진 2장 크게 보기">
+                <span class="arc-media">
+                  <img src="assets/photos/archive/archive_03_pt_01.jpg" width="622" height="1280" loading="lazy" alt="천장 라인조명과 거울 벽면을 따라 운동 기구를 배치한 PT 스튜디오">
+                  <span class="arc-badge">피트니스·필라테스</span>
+                  <span class="arc-count" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.2"/></svg>2장</span>
+                </span>
+                <span class="arc-info">
+                  <span class="arc-no">03</span>
+                  <strong class="arc-name">통창 PT 스튜디오</strong>
+                  <span class="arc-point">통창으로 트인 라운지와 블랙 러버 바닥 트레이닝 존</span>
+                </span>
+              </button>
+              <template class="arc-more">
+                <img src="assets/photos/archive/archive_03_pt_02.jpg" width="1280" height="1232" alt="통창 너머 하늘을 담은 라운지와 펜던트 조명">
+              </template>
+            </li>
+            <!-- [04] beauty · 뷰티·미용실 · 미러 스테이션 헤어살롱 -->
+            <li class="arc-cell reveal" data-archive data-no="04" data-cat="beauty" data-cat-label="뷰티·미용실" data-title="미러 스테이션 헤어살롱">
+              <button class="arc-card" type="button" aria-haspopup="dialog" aria-label="미러 스테이션 헤어살롱 — 사진 2장 크게 보기">
+                <span class="arc-media">
+                  <img src="assets/photos/archive/archive_04_salon_01.jpg" width="960" height="1280" loading="lazy" alt="벽면을 따라 이어지는 미러 스테이션과 살롱 체어">
+                  <span class="arc-badge">뷰티·미용실</span>
+                  <span class="arc-count" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.2"/></svg>2장</span>
+                </span>
+                <span class="arc-info">
+                  <span class="arc-no">04</span>
+                  <strong class="arc-name">미러 스테이션 헤어살롱</strong>
+                  <span class="arc-point">좌우 대칭 미러 스테이션과 콘크리트 천장</span>
+                </span>
+              </button>
+              <template class="arc-more">
+                <img src="assets/photos/archive/archive_04_salon_02.jpg" width="960" height="1280" alt="미러 스테이션과 우드 카운터가 보이는 헤어살롱 전경">
+              </template>
+            </li>
+            <!-- [05] office · 학원·오피스·쇼룸 · 네이비 월 오피스 라운지 -->
+            <li class="arc-cell reveal" data-archive data-no="05" data-cat="office" data-cat-label="학원·오피스·쇼룸" data-title="네이비 월 오피스 라운지">
+              <button class="arc-card" type="button" aria-haspopup="dialog" aria-label="네이비 월 오피스 라운지 — 사진 1장 크게 보기">
+                <span class="arc-media">
+                  <img src="assets/photos/archive/archive_05_office_01.jpg" width="1280" height="960" loading="lazy" alt="알루미늄 프레임 통유리 파티션으로 나눈 오피스 룸">
+                  <span class="arc-badge">학원·오피스·쇼룸</span>
+                  <span class="arc-count" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.2"/></svg>1장</span>
+                </span>
+                <span class="arc-info">
+                  <span class="arc-no">05</span>
+                  <strong class="arc-name">네이비 월 오피스 라운지</strong>
+                  <span class="arc-point">통유리 파티션으로 나눈 상담·업무 공간</span>
+                </span>
+              </button>
+            </li>
+            <!-- [06] office · 학원·오피스·쇼룸 · 아치 카운터 의류 쇼룸 -->
+            <li class="arc-cell reveal" data-archive data-no="06" data-cat="office" data-cat-label="학원·오피스·쇼룸" data-title="아치 카운터 의류 쇼룸">
+              <button class="arc-card" type="button" aria-haspopup="dialog" aria-label="아치 카운터 의류 쇼룸 — 사진 3장 크게 보기">
+                <span class="arc-media">
+                  <img src="assets/photos/archive/archive_06_showroom_01.jpg" width="1280" height="960" loading="lazy" alt="아치 도어 옆 플루티드 카운터와 우드 진열장이 있는 의류 쇼룸">
+                  <span class="arc-badge">학원·오피스·쇼룸</span>
+                  <span class="arc-count" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.2"/></svg>3장</span>
+                </span>
+                <span class="arc-info">
+                  <span class="arc-no">06</span>
+                  <strong class="arc-name">아치 카운터 의류 쇼룸</strong>
+                  <span class="arc-point">플루티드 아치 카운터와 플로팅 선반</span>
+                </span>
+              </button>
+              <template class="arc-more">
+                <img src="assets/photos/archive/archive_06_showroom_02.jpg" width="960" height="1280" alt="아치 카운터에서 이어지는 의류 쇼룸 전경">
+                <img src="assets/photos/archive/archive_06_showroom_03.jpg" width="1280" height="960" alt="의류 진열 레일과 전신 거울이 놓인 쇼룸">
+              </template>
+            </li>
+            <!-- [07] fitness · 피트니스·필라테스 · 필라테스 리포머 스튜디오 -->
+            <li class="arc-cell reveal" data-archive data-no="07" data-cat="fitness" data-cat-label="피트니스·필라테스" data-title="필라테스 리포머 스튜디오">
+              <button class="arc-card" type="button" aria-haspopup="dialog" aria-label="필라테스 리포머 스튜디오 — 사진 3장 크게 보기">
+                <span class="arc-media">
+                  <img src="assets/photos/archive/archive_07_pilates_01.jpg" width="1280" height="1280" loading="lazy" alt="리포머와 체어가 놓인 화이트 톤 필라테스 스튜디오">
+                  <span class="arc-badge">피트니스·필라테스</span>
+                  <span class="arc-count" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.2"/></svg>3장</span>
+                </span>
+                <span class="arc-info">
+                  <span class="arc-no">07</span>
+                  <strong class="arc-name">필라테스 리포머 스튜디오</strong>
+                  <span class="arc-point">우드 톤 복도와 리포머가 놓인 밝은 운동실</span>
+                </span>
+              </button>
+              <template class="arc-more">
+                <img src="assets/photos/archive/archive_07_pilates_02.jpg" width="622" height="1280" alt="천장 다운라이트가 이어지는 우드 바닥 복도">
+                <img src="assets/photos/archive/archive_07_pilates_03.jpg" width="622" height="1280" alt="창가 라운지 벤치와 우드 선반">
+              </template>
+            </li>
+            <!-- [08] fitness · 피트니스·필라테스 · 웨이트·필라테스 복합 피트니스 -->
+            <li class="arc-cell reveal" data-archive data-no="08" data-cat="fitness" data-cat-label="피트니스·필라테스" data-title="웨이트·필라테스 복합 피트니스">
+              <button class="arc-card" type="button" aria-haspopup="dialog" aria-label="웨이트·필라테스 복합 피트니스 — 사진 2장 크게 보기">
+                <span class="arc-media">
+                  <img src="assets/photos/archive/archive_08_fitness_01.jpg" width="1280" height="1280" loading="lazy" alt="거울 벽면과 덤벨 랙이 놓인 웨이트 트레이닝 존">
+                  <span class="arc-badge">피트니스·필라테스</span>
+                  <span class="arc-count" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.2"/></svg>2장</span>
+                </span>
+                <span class="arc-info">
+                  <span class="arc-no">08</span>
+                  <strong class="arc-name">웨이트·필라테스 복합 피트니스</strong>
+                  <span class="arc-point">덤벨 존과 우드 필라테스 룸을 한 공간에</span>
+                </span>
+              </button>
+              <template class="arc-more">
+                <img src="assets/photos/archive/archive_08_fitness_02.jpg" width="1280" height="1280" alt="통창으로 빛이 드는 웨이트 트레이닝 존 전경">
+              </template>
+            </li>
+            <!-- [09] cafe · 카페·베이커리 · 우드 카운터 베이커리 -->
+            <li class="arc-cell reveal" data-archive data-no="09" data-cat="cafe" data-cat-label="카페·베이커리" data-title="우드 카운터 베이커리">
+              <button class="arc-card" type="button" aria-haspopup="dialog" aria-label="우드 카운터 베이커리 — 사진 3장 크게 보기">
+                <span class="arc-media">
+                  <img src="assets/photos/archive/archive_09_bakery_01.jpg" width="622" height="1280" loading="lazy" alt="펜던트 조명과 에스프레소 머신이 올라간 우드 카운터">
+                  <span class="arc-badge">카페·베이커리</span>
+                  <span class="arc-count" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.2"/></svg>3장</span>
+                </span>
+                <span class="arc-info">
+                  <span class="arc-no">09</span>
+                  <strong class="arc-name">우드 카운터 베이커리</strong>
+                  <span class="arc-point">우드 카운터와 우드 니치, 자연광</span>
+                </span>
+              </button>
+              <template class="arc-more">
+                <img src="assets/photos/archive/archive_09_bakery_02.jpg" width="622" height="1280" alt="라디오 소품이 놓인 우드 니치와 수납함">
+                <img src="assets/photos/archive/archive_09_bakery_03.jpg" width="622" height="1280" alt="빛과 그림자가 드리운 콘크리트 벽 앞 화이트 체어">
+              </template>
+            </li>
+            <!-- [10] office · 학원·오피스·쇼룸 · 컬러 도어 키즈 교습소 -->
+            <li class="arc-cell reveal" data-archive data-no="10" data-cat="office" data-cat-label="학원·오피스·쇼룸" data-title="컬러 도어 키즈 교습소">
+              <button class="arc-card" type="button" aria-haspopup="dialog" aria-label="컬러 도어 키즈 교습소 — 사진 2장 크게 보기">
+                <span class="arc-media">
+                  <img src="assets/photos/archive/archive_10_kids_01.jpg" width="721" height="1280" loading="lazy" alt="옐로우 컬러 프레임과 화이트 도어로 완성한 교습소 출입문">
+                  <span class="arc-badge">학원·오피스·쇼룸</span>
+                  <span class="arc-count" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.2"/></svg>2장</span>
+                </span>
+                <span class="arc-info">
+                  <span class="arc-no">10</span>
+                  <strong class="arc-name">컬러 도어 키즈 교습소</strong>
+                  <span class="arc-point">옐로우 포인트 도어와 그린 벤치 대기 공간</span>
+                </span>
+              </button>
+              <template class="arc-more">
+                <img src="assets/photos/archive/archive_10_kids_02.jpg" width="721" height="1280" alt="우드 바닥과 어울리는 그린 벤치 대기석">
+              </template>
+            </li>
+          </ul>
+        </div>
+
+
         <!-- Next project -->
         <div class="next-project reveal">
           <div>
@@ -702,6 +911,30 @@
       </div>
     </div>
   </footer>
+
+  <!-- 시공 아카이브 라이트박스 (main.js 가 여닫음) -->
+  <div class="lb" id="archive-lightbox" role="dialog" aria-modal="true" aria-labelledby="lb-title" hidden>
+    <div class="lb-backdrop" data-lb-close></div>
+    <div class="lb-panel">
+      <div class="lb-caption">
+        <span class="lb-badge" id="lb-cat"></span>
+        <strong class="lb-title" id="lb-title"></strong>
+        <span class="lb-index" id="lb-index"></span>
+      </div>
+      <button class="lb-close" type="button" aria-label="닫기" data-lb-close>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+      <figure class="lb-stage">
+        <img id="lb-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="">
+      </figure>
+      <button class="lb-nav lb-prev" type="button" aria-label="이전 사진">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+      </button>
+      <button class="lb-nav lb-next" type="button" aria-label="다음 사진">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+      </button>
+    </div>
+  </div>
 
   <script src="js/main.js" defer></script>
 </body>
