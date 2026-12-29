@@ -20,7 +20,8 @@ uru_homepage/
     ├── logo-uru-cream.png      헤더용 'uru' 마크 (밝은 색)
     ├── logo-full-cream.png     푸터·소셜 이미지용 전체 로고
     ├── logo-full-deepgreen.png (이전 테마 예비 로고 · 현재 미사용)
-    ├── sheep-silhouette-dark.png / -gold.png / -cream.png  2027 양 실루엣 (히어로·푸터 장식)
+    ├── hero-emblem-2027.png    2027 정미년 크림슨·골드 원형 엠블럼 (히어로 우측 · 640×640)
+    ├── sheep-silhouette-dark.png / -gold.png  2027 양 실루엣 (404 페이지·푸터 장식)
     ├── favicon.ico / favicon-32.png / favicon.png / apple-touch-icon.png  (2027 크림슨 양 아이콘)
     ├── og-image.jpg            1200×630 Open Graph 이미지 (2027 크림슨)
     ├── pattern-crimson-sky.svg 배경 패턴 (골드 라인 원 · 별 · 십자)
@@ -69,7 +70,7 @@ uru_homepage/
 - 사진은 `assets/photos/` 에 같은 파일명으로 덮어쓰면 바로 반영됩니다. 교체한 사진은 `width`/`height` 도 함께 맞춰 주세요.
 - 개인정보(집 주소, 생년월일, 사업자등록번호, 전화번호)는 페이지에 넣지 않습니다.
 - 문의 경로는 인스타그램 DM(@urudesign_ · https://www.instagram.com/urudesign_/), 이메일(urudesign@naver.com), 티스토리 방명록·댓글입니다.
-- 관평동 브런치 카페는 운영을 마친 매장이라 본문에서 상호를 쓰지 않고 〈관평동 브런치 카페〉 시공 아카이브로 소개합니다. (간판이 나오는 사진은 사용하지 않음)
+- 관평동 브런치 카페는 운영을 마친 매장이라 본문에서 상호를 쓰지 않고 〈관평동 브런치 카페〉 시공 아카이브로 소개합니다.
 
 ## 시공 아카이브 10선 (업종 필터 · 라이트박스) 수정 방법
 
@@ -79,7 +80,13 @@ uru_homepage/
 - 카드를 지우거나 더하면 필터 탭의 `(개수)` 는 `js/main.js` 가 자동으로 다시 셉니다.
 - 사진을 더하려면 카드 안 `<template class="arc-more">` 에 `<img>` 한 줄을 추가하세요. 첫 사진은 카드 대표 이미지, 나머지는 라이트박스에서 넘겨 봅니다.
 - 사진 파일 규칙: `assets/photos/archive/archive_{현장번호}_{업종코드}_{순번}.jpg` · 긴 변 1280px · 품질 82 · EXIF 제거 · 파일명에 상호 금지.
-- 상호·로고·간판·인물 얼굴·차량번호가 보이는 사진은 올리지 않습니다.
+- 제목·설명·alt·캡션·파일명에는 상호를 넣지 않습니다. (사진 속 간판·로고는 사용 가능 — 2026-12-29 보스 확인)
+- 인물 얼굴·차량번호·공사 잔재가 보이는 사진은 사용하지 않습니다.
+
+## 히어로 우측 원형 엠블럼
+
+- 위치: `index.html` 의 `.hero-visual > .hero-emblem` — `assets/hero-emblem-2027.png` (640×640)을 원형 마스크로 띄우고, 바깥에 얇은 골드 링(`.hero-emblem::after`)과 일출 글로우(`.hero-emblem::before`)를 둡니다.
+- 이미지를 바꿀 때는 정사각형 PNG를 같은 파일명으로 덮어쓰고 `width`/`height` 를 맞춥니다.
 
 ## SEO 체크리스트 (배포 후)
 

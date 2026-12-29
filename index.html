@@ -41,7 +41,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Noto+Serif+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-  <link rel="preload" as="image" href="assets/photos/tanbang-lobby.jpg">
+  <link rel="preload" as="image" href="assets/hero-emblem-2027.png">
   <link rel="stylesheet" href="css/style.css">
   <script>document.documentElement.classList.add('js');</script>
 
@@ -154,7 +154,6 @@
       <div class="hero-scene" aria-hidden="true">
         <span class="hero-sun"></span>
         <span class="hero-ground"></span>
-        <img class="hero-sheep" src="assets/sheep-silhouette-dark.png" width="167" height="113" alt="">
       </div>
       <div class="container hero-grid">
         <div class="hero-copy">
@@ -186,10 +185,10 @@
         </div>
 
         <figure class="hero-visual">
-          <div class="hero-photo">
-            <img src="assets/photos/tanbang-lobby.jpg" width="1081" height="1081" alt="대전 탄방동 필라테스 스튜디오 로비 — 웜 아이보리 벽과 딥그린 포인트 벽, 초록 벨벳 체어, 스테인리스 유리 파티션" fetchpriority="high">
+          <div class="hero-emblem">
+            <img src="assets/hero-emblem-2027.png" width="640" height="640" alt="2027 정미년 붉은 양의 해를 담은 URU DESIGN 원형 엠블럼" fetchpriority="high">
           </div>
-          <figcaption><span>01</span> 대전 탄방동 필라테스 스튜디오 · 완공</figcaption>
+          <figcaption>2027 · 붉은 양의 해</figcaption>
         </figure>
       </div>
     </section>
@@ -491,7 +490,7 @@
             <div class="arc-head-copy">
               <p class="arc-eyebrow">Construction Archive</p>
               <h3 class="arc-title" id="arc-title">시공 아카이브 10선</h3>
-              <p class="arc-desc">대전 상가 시공 현장을 업종별로 모았습니다. 카드를 누르면 내부 사진을 크게 넘겨 볼 수 있습니다. 현장의 상호는 밝히지 않고, 공간의 기록만 담았습니다.</p>
+              <p class="arc-desc">대전 상가 시공 현장을 업종별로 모았습니다. 카드를 누르면 내부 사진을 크게 넘겨 볼 수 있습니다. 현장의 상호는 글에 적지 않고, 공간의 기록만 담았습니다.</p>
             </div>
             <div class="arc-filter" role="group" aria-label="업종으로 거르기">
               <button class="arc-tab is-active" type="button" data-filter="all" aria-pressed="true">전체 <span class="arc-tab-n">10</span></button>
@@ -541,11 +540,11 @@
             </li>
             <!-- [03] fitness · 피트니스·필라테스 · 통창 PT 스튜디오 -->
             <li class="arc-cell reveal" data-archive data-no="03" data-cat="fitness" data-cat-label="피트니스·필라테스" data-title="통창 PT 스튜디오">
-              <button class="arc-card" type="button" aria-haspopup="dialog" aria-label="통창 PT 스튜디오 — 사진 2장 크게 보기">
+              <button class="arc-card" type="button" aria-haspopup="dialog" aria-label="통창 PT 스튜디오 — 사진 3장 크게 보기">
                 <span class="arc-media">
                   <img src="assets/photos/archive/archive_03_pt_01.jpg" width="622" height="1280" loading="lazy" alt="천장 라인조명과 거울 벽면을 따라 운동 기구를 배치한 PT 스튜디오">
                   <span class="arc-badge">피트니스·필라테스</span>
-                  <span class="arc-count" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.2"/></svg>2장</span>
+                  <span class="arc-count" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.2"/></svg>3장</span>
                 </span>
                 <span class="arc-info">
                   <span class="arc-no">03</span>
@@ -555,6 +554,7 @@
               </button>
               <template class="arc-more">
                 <img src="assets/photos/archive/archive_03_pt_02.jpg" width="1280" height="1232" alt="통창 너머 하늘을 담은 라운지와 펜던트 조명">
+                <img src="assets/photos/archive/archive_03_pt_03.jpg" width="1280" height="827" alt="밤에 내부 조명이 켜진 통창 PT 스튜디오 외관">
               </template>
             </li>
             <!-- [04] beauty · 뷰티·미용실 · 미러 스테이션 헤어살롱 -->
@@ -577,18 +577,22 @@
             </li>
             <!-- [05] office · 학원·오피스·쇼룸 · 네이비 월 오피스 라운지 -->
             <li class="arc-cell reveal" data-archive data-no="05" data-cat="office" data-cat-label="학원·오피스·쇼룸" data-title="네이비 월 오피스 라운지">
-              <button class="arc-card" type="button" aria-haspopup="dialog" aria-label="네이비 월 오피스 라운지 — 사진 1장 크게 보기">
+              <button class="arc-card" type="button" aria-haspopup="dialog" aria-label="네이비 월 오피스 라운지 — 사진 3장 크게 보기">
                 <span class="arc-media">
-                  <img src="assets/photos/archive/archive_05_office_01.jpg" width="1280" height="960" loading="lazy" alt="알루미늄 프레임 통유리 파티션으로 나눈 오피스 룸">
+                  <img src="assets/photos/archive/archive_05_office_01.jpg" width="1280" height="960" loading="lazy" alt="네이비 포인트 월을 배경으로 가죽 소파와 우드 테이블을 놓은 오피스 라운지">
                   <span class="arc-badge">학원·오피스·쇼룸</span>
-                  <span class="arc-count" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.2"/></svg>1장</span>
+                  <span class="arc-count" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.2"/></svg>3장</span>
                 </span>
                 <span class="arc-info">
                   <span class="arc-no">05</span>
                   <strong class="arc-name">네이비 월 오피스 라운지</strong>
-                  <span class="arc-point">통유리 파티션으로 나눈 상담·업무 공간</span>
+                  <span class="arc-point">네이비 포인트 월 라운지와 플랜터, 통유리 파티션</span>
                 </span>
               </button>
+              <template class="arc-more">
+                <img src="assets/photos/archive/archive_05_office_02.jpg" width="1280" height="960" alt="콘크리트 플랜터에 식물을 가득 심은 오피스 입구와 네이비 포인트 월">
+                <img src="assets/photos/archive/archive_05_office_03.jpg" width="1280" height="960" alt="알루미늄 프레임 통유리 파티션으로 나눈 오피스 룸">
+              </template>
             </li>
             <!-- [06] office · 학원·오피스·쇼룸 · 아치 카운터 의류 쇼룸 -->
             <li class="arc-cell reveal" data-archive data-no="06" data-cat="office" data-cat-label="학원·오피스·쇼룸" data-title="아치 카운터 의류 쇼룸">
@@ -630,11 +634,11 @@
             </li>
             <!-- [08] fitness · 피트니스·필라테스 · 웨이트·필라테스 복합 피트니스 -->
             <li class="arc-cell reveal" data-archive data-no="08" data-cat="fitness" data-cat-label="피트니스·필라테스" data-title="웨이트·필라테스 복합 피트니스">
-              <button class="arc-card" type="button" aria-haspopup="dialog" aria-label="웨이트·필라테스 복합 피트니스 — 사진 2장 크게 보기">
+              <button class="arc-card" type="button" aria-haspopup="dialog" aria-label="웨이트·필라테스 복합 피트니스 — 사진 3장 크게 보기">
                 <span class="arc-media">
                   <img src="assets/photos/archive/archive_08_fitness_01.jpg" width="1280" height="1280" loading="lazy" alt="거울 벽면과 덤벨 랙이 놓인 웨이트 트레이닝 존">
                   <span class="arc-badge">피트니스·필라테스</span>
-                  <span class="arc-count" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.2"/></svg>2장</span>
+                  <span class="arc-count" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.2"/></svg>3장</span>
                 </span>
                 <span class="arc-info">
                   <span class="arc-no">08</span>
@@ -644,6 +648,7 @@
               </button>
               <template class="arc-more">
                 <img src="assets/photos/archive/archive_08_fitness_02.jpg" width="1280" height="1280" alt="통창으로 빛이 드는 웨이트 트레이닝 존 전경">
+                <img src="assets/photos/archive/archive_08_fitness_03.jpg" width="1280" height="1280" alt="스포트라이트가 내리쬐는 화이트 로고 월과 테라조 바닥">
               </template>
             </li>
             <!-- [09] cafe · 카페·베이커리 · 우드 카운터 베이커리 -->
