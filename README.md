@@ -14,15 +14,16 @@ uru_homepage/
 ├── robots.txt            검색 로봇 허용 + sitemap 위치
 ├── sitemap.xml           사이트맵
 ├── .nojekyll             Jekyll 변환 없이 정적 파일 그대로 배포
-├── css/style.css         스타일 (딥 포레스트 그린 · 웜 아이보리 · 크림슨 · 브론즈)
+├── css/style.css         스타일 (2027 정미년 크림슨 — 딥 와인 · 크림 · 선라이즈 골드 · 골드 라인)
 ├── js/main.js            헤더 스크롤 상태 · 모바일 메뉴 · 등장 애니메이션
 └── assets/
     ├── logo-uru-cream.png      헤더용 'uru' 마크 (밝은 색)
     ├── logo-full-cream.png     푸터·소셜 이미지용 전체 로고
-    ├── logo-full-deepgreen.png (밝은 배경용 예비 로고)
-    ├── favicon.ico / favicon.png / apple-touch-icon.png
-    ├── og-image.jpg            1200×630 Open Graph 이미지
-    ├── pattern-blueprint.svg   배경 설계도 패턴
+    ├── logo-full-deepgreen.png (이전 테마 예비 로고 · 현재 미사용)
+    ├── sheep-silhouette-dark.png / -gold.png / -cream.png  2027 양 실루엣 (히어로·푸터 장식)
+    ├── favicon.ico / favicon-32.png / favicon.png / apple-touch-icon.png  (2027 크림슨 양 아이콘)
+    ├── og-image.jpg            1200×630 Open Graph 이미지 (2027 크림슨)
+    ├── pattern-crimson-sky.svg 배경 패턴 (골드 라인 원 · 별 · 십자)
     └── photos/
         ├── tanbang-lobby.jpg · tanbang-partition.jpg · tanbang-group-studio.jpg
         ├── tanbang-group-room.jpg · tanbang-private-room.jpg   (탄방동 필라테스)

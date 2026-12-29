@@ -1,27 +1,31 @@
 /* ==========================================================================
    URU DESIGN | 우르 — 공식 브랜드 홈페이지
-   Color: Deep Forest Green #0b241d / #123429 · Warm Ivory #f6f2ea
-          Muted Crimson #9b2c2c · Bronze #b69362
+   Theme: 2027 정미년(붉은 양의 해) — Deep Wine #2b0b0f / #3a0f14
+          Cream #f6efe3 · Sunrise Gold #f2a03c · Gold Line #c9a25c · Crimson #8f2a24
    Type : Noto Serif KR (headings) · Noto Sans KR (body)
    ========================================================================== */
 
 :root {
-  --green-950: #061712;
-  --green-900: #0b241d;
-  --green-800: #123429;
-  --green-700: #1a4637;
-  --ivory: #f6f2ea;
-  --ivory-2: #ece5d7;
-  --paper: #fbf8f2;
-  --white: #fffdf9;
-  --bronze: #b69362;
-  --bronze-2: #d6bd93;
-  --crimson: #9b2c2c;
-  --ink: #18231e;
-  --ink-soft: #3d4a44;
-  --muted: #66736c;
-  --line: rgba(24, 35, 30, 0.13);
-  --line-light: rgba(246, 242, 234, 0.16);
+  --wine-950: #1d0709;
+  --wine-900: #2b0b0f;
+  --wine-800: #3a0f14;
+  --wine-700: #52171b;
+  --ivory: #f6efe3;
+  --ivory-2: #efe3cf;
+  --paper: #fcf8f1;
+  --white: #fffcf6;
+  --gold: #c9a25c;
+  --gold-2: #e8c98a;
+  --gold-ink: #8a5a1f;
+  --sun: #f2a03c;
+  --orange: #e0762a;
+  --crimson: #8f2a24;
+  --crimson-deep: #7a1f22;
+  --ink: #2a1215;
+  --ink-soft: #4a3033;
+  --muted: #6b5150;
+  --line: rgba(42, 18, 21, 0.14);
+  --line-light: rgba(246, 239, 227, 0.17);
   --serif: "Noto Serif KR", "Noto Serif CJK KR", "Nanum Myeongjo", Batang, serif;
   --sans: "Noto Sans KR", "Noto Sans CJK KR", "Apple SD Gothic Neo", "Malgun Gothic", "Helvetica Neue", Arial, sans-serif;
   --container: 1200px;
@@ -63,10 +67,10 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 
 figure { margin: 0; }
 
-::selection { background: var(--bronze-2); color: var(--green-950); }
+::selection { background: var(--gold-2); color: var(--wine-950); }
 
 :focus-visible {
-  outline: 2px solid var(--bronze-2);
+  outline: 2px solid var(--gold-2);
   outline-offset: 3px;
 }
 
@@ -77,7 +81,7 @@ figure { margin: 0; }
   z-index: 200;
   padding: 10px 18px;
   background: var(--ivory);
-  color: var(--green-900);
+  color: var(--wine-900);
   font-size: 0.88rem;
   text-decoration: none;
   transition: top 0.2s;
@@ -115,10 +119,10 @@ html.js .reveal.is-visible {
   transition: background 0.35s ease, box-shadow 0.35s ease, backdrop-filter 0.35s ease;
 }
 .site-header.is-scrolled {
-  background: rgba(11, 36, 29, 0.94);
+  background: rgba(43, 11, 15, 0.94);
   -webkit-backdrop-filter: blur(12px);
   backdrop-filter: blur(12px);
-  box-shadow: 0 1px 0 rgba(246, 242, 234, 0.1);
+  box-shadow: 0 1px 0 rgba(246, 239, 227, 0.1);
 }
 /* menu-open must not keep backdrop-filter: it would become the containing
    block for the fixed full-screen nav. The nav panel supplies its own bg. */
@@ -161,7 +165,7 @@ html.js .reveal.is-visible {
   font-size: 0.58rem;
   font-weight: 500;
   letter-spacing: 0.3em;
-  color: var(--bronze-2);
+  color: var(--gold-2);
 }
 
 .nav {
@@ -172,7 +176,7 @@ html.js .reveal.is-visible {
 .nav > a:not(.header-cta) {
   position: relative;
   padding: 6px 0;
-  color: rgba(246, 242, 234, 0.84);
+  color: rgba(246, 239, 227, 0.84);
   font-size: 0.92rem;
   letter-spacing: 0.02em;
   text-decoration: none;
@@ -185,7 +189,7 @@ html.js .reveal.is-visible {
   right: 0;
   bottom: 0;
   height: 1px;
-  background: var(--bronze-2);
+  background: var(--gold-2);
   transform: scaleX(0);
   transform-origin: left;
   transition: transform 0.35s var(--ease);
@@ -196,7 +200,7 @@ html.js .reveal.is-visible {
 .header-cta {
   margin-left: 6px;
   padding: 11px 22px;
-  border: 1px solid rgba(214, 189, 147, 0.55);
+  border: 1px solid rgba(232, 201, 138, 0.55);
   color: var(--ivory);
   font-size: 0.88rem;
   letter-spacing: 0.06em;
@@ -204,9 +208,9 @@ html.js .reveal.is-visible {
   transition: background 0.25s, color 0.25s, border-color 0.25s;
 }
 .header-cta:hover {
-  background: var(--bronze);
-  border-color: var(--bronze);
-  color: var(--green-950);
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--wine-950);
 }
 
 .nav-toggle {
@@ -216,7 +220,7 @@ html.js .reveal.is-visible {
   width: 44px;
   height: 44px;
   padding: 0;
-  border: 1px solid rgba(246, 242, 234, 0.25);
+  border: 1px solid rgba(246, 239, 227, 0.25);
   background: transparent;
   color: var(--ivory);
   cursor: pointer;
@@ -245,7 +249,7 @@ html.js .reveal.is-visible {
   align-items: center;
   min-height: 100svh;
   padding: calc(var(--header-h) + 72px) 0 88px;
-  background: var(--green-900);
+  background: var(--wine-900);
   color: var(--ivory);
   overflow: hidden;
   isolation: isolate;
@@ -254,20 +258,59 @@ html.js .reveal.is-visible {
   content: "";
   position: absolute;
   inset: 0;
-  z-index: -2;
+  z-index: -3;
   background:
-    radial-gradient(1100px 760px at 86% 8%, rgba(182, 147, 98, 0.2), transparent 62%),
-    radial-gradient(900px 720px at 0% 100%, rgba(26, 70, 55, 0.75), transparent 66%),
-    linear-gradient(160deg, #103127 0%, #0b241d 48%, #081d17 100%);
+    radial-gradient(1100px 560px at 88% 108%, rgba(242, 160, 60, 0.44), rgba(224, 118, 42, 0.16) 45%, transparent 74%),
+    radial-gradient(900px 640px at 0% 0%, rgba(122, 31, 34, 0.6), transparent 62%),
+    linear-gradient(180deg, #1f070a 0%, #2b0b0f 32%, #3a0f14 60%, #52171b 86%, #6b1e1c 100%);
 }
 .hero::after {
   content: "";
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: url("../assets/pattern-blueprint.svg") center / cover no-repeat;
-  opacity: 0.5;
+  background: url("../assets/pattern-crimson-sky.svg") center / cover no-repeat;
+  opacity: 0.62;
   pointer-events: none;
+}
+
+/* 2027 crimson horizon: sun disc · ground · tiny sheep silhouette */
+.hero-scene {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  pointer-events: none;
+  overflow: hidden;
+}
+.hero-sun {
+  position: absolute;
+  right: 86px;
+  bottom: 28px;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  transform: translateX(50%);
+  background: radial-gradient(circle at 50% 42%, #ffe9b8 0%, #f8c46c 38%, #f2a03c 66%, rgba(242, 160, 60, 0) 73%);
+  box-shadow: 0 0 70px 26px rgba(242, 160, 60, 0.5), 0 0 190px 70px rgba(224, 118, 42, 0.28);
+  opacity: 0.95;
+}
+.hero-ground {
+  position: absolute;
+  left: -4%;
+  right: -4%;
+  bottom: 0;
+  height: 56px;
+  border-radius: 50% 50% 0 0 / 16px 16px 0 0;
+  background: linear-gradient(180deg, #1c0709 0%, #120406 100%);
+  box-shadow: 0 -1px 0 rgba(242, 160, 60, 0.3), 0 -34px 60px rgba(242, 160, 60, 0.12);
+}
+.hero-sheep {
+  position: absolute;
+  right: 52px;
+  bottom: 54px;
+  width: 68px;
+  height: auto;
+  opacity: 0.96;
 }
 
 .hero-grid {
@@ -282,7 +325,7 @@ html.js .reveal.is-visible {
   align-items: center;
   gap: 14px;
   margin: 0 0 30px;
-  color: var(--bronze-2);
+  color: var(--gold-2);
   font-size: 0.76rem;
   font-weight: 500;
   letter-spacing: 0.24em;
@@ -292,7 +335,7 @@ html.js .reveal.is-visible {
   content: "";
   width: 36px;
   height: 1px;
-  background: var(--bronze-2);
+  background: var(--gold-2);
   flex: none;
 }
 
@@ -309,7 +352,11 @@ html.js .reveal.is-visible {
 .hero h1 em {
   position: relative;
   font-style: normal;
-  color: var(--bronze-2);
+  color: var(--sun);
+  background: linear-gradient(180deg, #ffe1a3 0%, var(--sun) 62%, var(--orange) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
   white-space: nowrap;
 }
 .hero h1 em::after {
@@ -319,13 +366,13 @@ html.js .reveal.is-visible {
   right: 0;
   bottom: 4px;
   height: 2px;
-  background: linear-gradient(90deg, var(--bronze), rgba(182, 147, 98, 0));
+  background: linear-gradient(90deg, var(--sun), rgba(224, 118, 42, 0));
 }
 
 .hero-lead {
   max-width: 34rem;
   margin: 0 0 38px;
-  color: rgba(246, 242, 234, 0.8);
+  color: rgba(246, 239, 227, 0.8);
   font-size: 1.05rem;
   font-weight: 300;
   line-height: 1.95;
@@ -357,16 +404,16 @@ html.js .reveal.is-visible {
   transition: background 0.25s, color 0.25s, border-color 0.25s, transform 0.25s;
 }
 .btn svg { width: 16px; height: 16px; flex: none; }
-.btn-primary { background: var(--ivory); color: var(--green-900); }
-.btn-primary:hover { background: var(--bronze-2); }
-.btn-ghost { border-color: rgba(246, 242, 234, 0.36); color: var(--ivory); }
-.btn-ghost:hover { border-color: var(--bronze-2); color: var(--bronze-2); }
-.btn-dark { background: var(--green-900); color: var(--ivory); }
-.btn-dark:hover { background: var(--green-700); }
-.btn-outline-dark { border-color: rgba(18, 52, 41, 0.32); color: var(--green-800); }
-.btn-outline-dark:hover { background: var(--green-900); border-color: var(--green-900); color: var(--ivory); }
-.btn-bronze { background: var(--bronze); color: var(--green-950); }
-.btn-bronze:hover { background: var(--bronze-2); }
+.btn-primary { background: var(--ivory); color: var(--wine-900); }
+.btn-primary:hover { background: var(--gold-2); }
+.btn-ghost { border-color: rgba(246, 239, 227, 0.36); color: var(--ivory); }
+.btn-ghost:hover { border-color: var(--gold-2); color: var(--gold-2); }
+.btn-dark { background: var(--wine-900); color: var(--ivory); }
+.btn-dark:hover { background: var(--wine-700); }
+.btn-outline-dark { border-color: rgba(58, 15, 20, 0.32); color: var(--wine-800); }
+.btn-outline-dark:hover { background: var(--wine-900); border-color: var(--wine-900); color: var(--ivory); }
+.btn-gold { background: var(--gold); color: var(--wine-950); }
+.btn-gold:hover { background: var(--gold-2); }
 
 .hero-meta {
   display: flex;
@@ -375,12 +422,12 @@ html.js .reveal.is-visible {
   padding: 24px 0 0;
   border-top: 1px solid var(--line-light);
   font-size: 0.86rem;
-  color: rgba(246, 242, 234, 0.72);
+  color: rgba(246, 239, 227, 0.72);
 }
 .hero-meta span {
   display: block;
   margin-bottom: 5px;
-  color: var(--bronze-2);
+  color: var(--gold-2);
   font-size: 0.68rem;
   font-weight: 500;
   letter-spacing: 0.22em;
@@ -399,8 +446,8 @@ html.js .reveal.is-visible {
   top: 18px;
   right: -18px;
   bottom: -18px;
-  border: 1px solid var(--bronze);
-  opacity: 0.6;
+  border: 1px solid var(--gold);
+  opacity: 0.78;
 }
 .hero-photo img {
   position: relative;
@@ -416,7 +463,7 @@ html.js .reveal.is-visible {
   position: absolute;
   inset: 14px;
   z-index: 2;
-  border: 1px solid rgba(246, 242, 234, 0.26);
+  border: 1px solid rgba(246, 239, 227, 0.26);
   pointer-events: none;
 }
 .hero-visual figcaption {
@@ -425,14 +472,14 @@ html.js .reveal.is-visible {
   gap: 12px;
   max-width: 480px;
   margin: 34px 0 0 auto;
-  color: rgba(246, 242, 234, 0.66);
+  color: rgba(246, 239, 227, 0.66);
   font-size: 0.8rem;
   letter-spacing: 0.02em;
 }
 .hero-visual figcaption span {
   font-family: var(--serif);
   font-size: 0.95rem;
-  color: var(--bronze-2);
+  color: var(--gold-2);
 }
 
 /* --------------------------------------------------------------------------
@@ -441,9 +488,9 @@ html.js .reveal.is-visible {
 .ticker {
   position: relative;
   overflow: hidden;
-  background: var(--green-950);
-  border-top: 1px solid rgba(246, 242, 234, 0.07);
-  border-bottom: 1px solid rgba(246, 242, 234, 0.07);
+  background: var(--wine-950);
+  border-top: 1px solid rgba(246, 239, 227, 0.07);
+  border-bottom: 1px solid rgba(246, 239, 227, 0.07);
   padding: 16px 0;
 }
 .ticker-track {
@@ -452,7 +499,7 @@ html.js .reveal.is-visible {
   gap: 34px;
   width: max-content;
   animation: ticker 38s linear infinite;
-  color: rgba(246, 242, 234, 0.68);
+  color: rgba(246, 239, 227, 0.68);
   font-size: 0.82rem;
   letter-spacing: 0.2em;
   white-space: nowrap;
@@ -460,12 +507,12 @@ html.js .reveal.is-visible {
 .ticker-track i {
   font-style: normal;
   font-size: 0.5rem;
-  color: var(--bronze);
+  color: var(--gold);
   transform: translateY(-1px);
 }
 .ticker-track b {
   font-weight: 500;
-  color: var(--bronze-2);
+  color: var(--gold-2);
 }
 @keyframes ticker {
   from { transform: translateX(0); }
@@ -478,18 +525,18 @@ html.js .reveal.is-visible {
 .section { padding: 122px 0; position: relative; }
 .section--ivory { background: var(--ivory); }
 .section--paper { background: var(--paper); }
-.section--green {
-  background: var(--green-900);
+.section--wine {
+  background: var(--wine-900);
   color: var(--ivory);
   overflow: hidden;
   isolation: isolate;
 }
-.section--green::before {
+.section--wine::before {
   content: "";
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: url("../assets/pattern-blueprint.svg") center / cover no-repeat;
+  background: url("../assets/pattern-crimson-sky.svg") center / cover no-repeat;
   opacity: 0.28;
   pointer-events: none;
 }
@@ -499,7 +546,7 @@ html.js .reveal.is-visible {
   align-items: center;
   gap: 12px;
   margin: 0 0 20px;
-  color: var(--bronze);
+  color: var(--gold-ink);
   font-size: 0.74rem;
   font-weight: 600;
   letter-spacing: 0.24em;
@@ -512,7 +559,7 @@ html.js .reveal.is-visible {
   background: currentColor;
   flex: none;
 }
-.section--green .eyebrow { color: var(--bronze-2); }
+.section--wine .eyebrow { color: var(--gold-2); }
 
 .section-head { max-width: 760px; margin-bottom: 60px; }
 .section-head--center { margin-inline: auto; text-align: center; }
@@ -528,7 +575,7 @@ html.js .reveal.is-visible {
   color: var(--ink);
   word-break: keep-all;
 }
-.section--green .section-title { color: var(--ivory); }
+.section--wine .section-title { color: var(--ivory); }
 
 .section-desc {
   margin: 0;
@@ -538,7 +585,7 @@ html.js .reveal.is-visible {
   line-height: 1.9;
   word-break: keep-all;
 }
-.section--green .section-desc { color: rgba(246, 242, 234, 0.72); }
+.section--wine .section-desc { color: rgba(246, 239, 227, 0.72); }
 
 /* --------------------------------------------------------------------------
    Story
@@ -556,7 +603,7 @@ html.js .reveal.is-visible {
   transition: background 0.35s;
 }
 .story-card:last-child { border-right: 0; }
-.story-card:hover { background: rgba(255, 253, 249, 0.66); }
+.story-card:hover { background: rgba(255, 252, 246, 0.66); }
 .story-card::before {
   content: "";
   position: absolute;
@@ -568,7 +615,7 @@ html.js .reveal.is-visible {
   transition: width 0.5s var(--ease);
 }
 .story-card:hover::before { width: 100%; }
-.story-card--gold::before { background: var(--bronze); }
+.story-card--gold::before { background: var(--gold); }
 .story-num {
   font-family: var(--serif);
   font-size: 0.95rem;
@@ -579,7 +626,7 @@ html.js .reveal.is-visible {
 .story-en {
   display: block;
   margin: 16px 0 0;
-  color: var(--bronze);
+  color: var(--gold-ink);
   font-size: 0.68rem;
   font-weight: 600;
   letter-spacing: 0.24em;
@@ -618,7 +665,7 @@ html.js .reveal.is-visible {
   font-size: clamp(1.15rem, 1.8vw, 1.42rem);
   font-weight: 500;
   line-height: 1.7;
-  color: var(--green-900);
+  color: var(--wine-900);
   word-break: keep-all;
 }
 .story-quote small {
@@ -641,7 +688,7 @@ html.js .reveal.is-visible {
 .facts span {
   display: block;
   margin-bottom: 6px;
-  color: var(--bronze);
+  color: var(--gold-ink);
   font-size: 0.66rem;
   font-weight: 600;
   letter-spacing: 0.2em;
@@ -661,16 +708,16 @@ html.js .reveal.is-visible {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 1px;
-  background: rgba(246, 242, 234, 0.14);
-  border: 1px solid rgba(246, 242, 234, 0.14);
+  background: rgba(246, 239, 227, 0.14);
+  border: 1px solid rgba(246, 239, 227, 0.14);
 }
 .service {
   position: relative;
   padding: 38px 34px 36px;
-  background: var(--green-900);
+  background: var(--wine-900);
   transition: background 0.35s;
 }
-.service:hover { background: var(--green-800); }
+.service:hover { background: var(--wine-800); }
 .service-top {
   display: flex;
   align-items: flex-start;
@@ -680,13 +727,13 @@ html.js .reveal.is-visible {
 .service-icon {
   width: 36px;
   height: 36px;
-  color: var(--bronze-2);
+  color: var(--gold-2);
 }
 .service-num {
   font-family: var(--serif);
   font-size: 0.86rem;
   letter-spacing: 0.12em;
-  color: rgba(214, 189, 147, 0.6);
+  color: rgba(232, 201, 138, 0.6);
 }
 .service h3 {
   margin: 0 0 12px;
@@ -699,7 +746,7 @@ html.js .reveal.is-visible {
 }
 .service p {
   margin: 0;
-  color: rgba(246, 242, 234, 0.7);
+  color: rgba(246, 239, 227, 0.7);
   font-size: 0.9rem;
   font-weight: 300;
   line-height: 1.85;
@@ -738,7 +785,7 @@ html.js .reveal.is-visible {
   content: "";
   position: absolute;
   inset: 12px;
-  border: 1px solid rgba(246, 242, 234, 0.4);
+  border: 1px solid rgba(246, 239, 227, 0.4);
   pointer-events: none;
 }
 .project-main figcaption {
@@ -747,7 +794,7 @@ html.js .reveal.is-visible {
   bottom: 22px;
   z-index: 2;
   padding: 6px 12px;
-  background: rgba(11, 36, 29, 0.78);
+  background: rgba(43, 11, 15, 0.78);
   -webkit-backdrop-filter: blur(4px);
   backdrop-filter: blur(4px);
   color: var(--ivory);
@@ -781,7 +828,7 @@ html.js .reveal.is-visible {
   align-items: center;
   gap: 12px;
   margin: 0 0 18px;
-  color: var(--bronze);
+  color: var(--gold-ink);
   font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: 0.22em;
@@ -808,7 +855,7 @@ html.js .reveal.is-visible {
   display: inline-block;
   margin-left: 10px;
   padding: 4px 10px;
-  border: 1px solid rgba(155, 44, 44, 0.36);
+  border: 1px solid rgba(143, 42, 36, 0.36);
   color: var(--crimson);
   font-family: var(--sans);
   font-size: 0.7rem;
@@ -864,8 +911,8 @@ html.js .reveal.is-visible {
   align-items: center;
   gap: 8px;
   padding-bottom: 4px;
-  border-bottom: 1px solid rgba(18, 52, 41, 0.3);
-  color: var(--green-800);
+  border-bottom: 1px solid rgba(58, 15, 20, 0.3);
+  color: var(--wine-800);
   font-size: 0.9rem;
   font-weight: 500;
   text-decoration: none;
@@ -883,7 +930,9 @@ html.js .reveal.is-visible {
   gap: 24px 40px;
   margin-top: 24px;
   padding: 46px 52px;
-  background: var(--green-900);
+  background:
+    radial-gradient(620px 300px at 86% 120%, rgba(242, 160, 60, 0.26), transparent 72%),
+    var(--wine-900);
   color: var(--ivory);
   overflow: hidden;
   isolation: isolate;
@@ -893,13 +942,13 @@ html.js .reveal.is-visible {
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: url("../assets/pattern-blueprint.svg") right center / cover no-repeat;
-  opacity: 0.4;
+  background: url("../assets/pattern-crimson-sky.svg") right center / cover no-repeat;
+  opacity: 0.42;
 }
 .next-project .label {
   display: block;
   margin-bottom: 12px;
-  color: var(--bronze-2);
+  color: var(--gold-2);
   font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: 0.22em;
@@ -934,7 +983,7 @@ html.js .reveal.is-visible {
   gap: 16px;
   margin-bottom: 8px;
   padding-bottom: 20px;
-  border-bottom: 2px solid var(--green-900);
+  border-bottom: 2px solid var(--wine-900);
 }
 .archive-head h3 {
   display: flex;
@@ -967,7 +1016,7 @@ html.js .reveal.is-visible {
   transition: background 0.3s, padding-left 0.3s;
 }
 a.ep:hover {
-  background: rgba(255, 253, 249, 0.7);
+  background: rgba(255, 252, 246, 0.7);
   padding-left: 14px;
 }
 .ep-num {
@@ -975,7 +1024,7 @@ a.ep:hover {
   font-size: 1rem;
   font-weight: 500;
   letter-spacing: 0.06em;
-  color: var(--bronze);
+  color: var(--gold-ink);
 }
 .ep-title {
   display: block;
@@ -998,15 +1047,15 @@ a.ep:hover {
 }
 .ep-status {
   padding: 4px 9px;
-  border: 1px solid rgba(18, 52, 41, 0.28);
-  color: var(--green-700);
+  border: 1px solid rgba(58, 15, 20, 0.28);
+  color: var(--wine-700);
   font-size: 0.7rem;
   font-weight: 500;
   letter-spacing: 0.04em;
   white-space: nowrap;
 }
 .ep-status--soon {
-  border-color: rgba(155, 44, 44, 0.3);
+  border-color: rgba(143, 42, 36, 0.3);
   color: var(--crimson);
 }
 
@@ -1021,11 +1070,11 @@ a.ep:hover {
   transition: background 0.3s, padding-left 0.3s;
 }
 .post:first-of-type { border-top: 1px solid var(--line); }
-.post:hover { background: rgba(255, 253, 249, 0.7); padding-left: 14px; }
+.post:hover { background: rgba(255, 252, 246, 0.7); padding-left: 14px; }
 .post-tag {
   display: block;
   margin-bottom: 10px;
-  color: var(--bronze);
+  color: var(--gold-ink);
   font-size: 0.7rem;
   font-weight: 600;
   letter-spacing: 0.18em;
@@ -1055,7 +1104,9 @@ a.ep:hover {
 .contact {
   position: relative;
   padding: 126px 0 118px;
-  background: linear-gradient(165deg, var(--green-900) 0%, var(--green-950) 100%);
+  background:
+    radial-gradient(900px 440px at 50% 110%, rgba(224, 118, 42, 0.24), transparent 70%),
+    linear-gradient(165deg, var(--wine-900) 0%, var(--wine-950) 100%);
   color: var(--ivory);
   overflow: hidden;
   isolation: isolate;
@@ -1066,14 +1117,14 @@ a.ep:hover {
   inset: 0;
   z-index: -1;
   background:
-    radial-gradient(800px 520px at 50% 0%, rgba(182, 147, 98, 0.16), transparent 62%),
-    url("../assets/pattern-blueprint.svg") center / cover no-repeat;
+    radial-gradient(800px 520px at 50% 0%, rgba(242, 160, 60, 0.14), transparent 62%),
+    url("../assets/pattern-crimson-sky.svg") center / cover no-repeat;
   opacity: 0.55;
 }
-.contact .eyebrow { color: var(--bronze-2); }
+.contact .eyebrow { color: var(--gold-2); }
 .contact .section-head { max-width: 920px; }
 .contact .section-title { font-size: clamp(1.75rem, 3vw, 2.5rem); color: var(--ivory); }
-.contact .section-desc { color: rgba(246, 242, 234, 0.74); }
+.contact .section-desc { color: rgba(246, 239, 227, 0.74); }
 .br-mobile { display: none; }
 
 .contact-grid {
@@ -1088,25 +1139,25 @@ a.ep:hover {
   flex-direction: column;
   gap: 6px;
   padding: 34px 30px 32px;
-  border: 1px solid rgba(246, 242, 234, 0.18);
-  background: rgba(246, 242, 234, 0.035);
+  border: 1px solid rgba(246, 239, 227, 0.2);
+  background: rgba(29, 7, 9, 0.72);
   color: var(--ivory);
   text-decoration: none;
   transition: background 0.3s, border-color 0.3s, transform 0.3s var(--ease);
 }
 .contact-card:hover {
-  background: rgba(246, 242, 234, 0.08);
-  border-color: var(--bronze-2);
+  background: rgba(58, 15, 20, 0.85);
+  border-color: var(--gold-2);
   transform: translateY(-3px);
 }
 .contact-card .ico {
   width: 26px;
   height: 26px;
   margin-bottom: 16px;
-  color: var(--bronze-2);
+  color: var(--gold-2);
 }
 .contact-card .label {
-  color: var(--bronze-2);
+  color: var(--gold-2);
   font-size: 0.7rem;
   font-weight: 600;
   letter-spacing: 0.2em;
@@ -1121,7 +1172,7 @@ a.ep:hover {
 }
 .contact-card .hint {
   margin-top: 4px;
-  color: rgba(246, 242, 234, 0.62);
+  color: rgba(246, 239, 227, 0.62);
   font-size: 0.84rem;
   font-weight: 300;
   line-height: 1.6;
@@ -1132,15 +1183,15 @@ a.ep:hover {
   top: 30px;
   width: 18px;
   height: 18px;
-  color: rgba(246, 242, 234, 0.4);
+  color: rgba(246, 239, 227, 0.4);
   transition: transform 0.3s, color 0.3s;
 }
-.contact-card:hover .go { color: var(--bronze-2); transform: translate(3px, -3px); }
+.contact-card:hover .go { color: var(--gold-2); transform: translate(3px, -3px); }
 
 .contact-note {
   margin: 30px 0 0;
   text-align: center;
-  color: rgba(246, 242, 234, 0.5);
+  color: rgba(246, 239, 227, 0.5);
   font-size: 0.82rem;
   font-weight: 300;
   letter-spacing: 0.02em;
@@ -1151,9 +1202,9 @@ a.ep:hover {
    -------------------------------------------------------------------------- */
 .site-footer {
   padding: 58px 0 30px;
-  background: #05130f;
-  color: rgba(246, 242, 234, 0.66);
-  border-top: 1px solid rgba(246, 242, 234, 0.08);
+  background: #170508;
+  color: rgba(246, 239, 227, 0.66);
+  border-top: 1px solid rgba(246, 239, 227, 0.08);
 }
 .footer-top {
   display: flex;
@@ -1161,16 +1212,23 @@ a.ep:hover {
   flex-wrap: wrap;
   gap: 36px;
   padding-bottom: 38px;
-  border-bottom: 1px solid rgba(246, 242, 234, 0.1);
+  border-bottom: 1px solid rgba(246, 239, 227, 0.1);
 }
 .footer-brand { max-width: 300px; }
-.footer-brand img { width: 112px; height: auto; margin-bottom: 18px; }
+.footer-logo {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+.footer-logo-main { width: 112px; height: auto; }
+.footer-sheep { width: 30px; height: auto; margin-bottom: 2px; opacity: 0.85; }
 .footer-brand p {
   margin: 0;
   font-family: var(--serif);
   font-size: 0.98rem;
   line-height: 1.75;
-  color: rgba(246, 242, 234, 0.82);
+  color: rgba(246, 239, 227, 0.82);
   word-break: keep-all;
 }
 .footer-nav {
@@ -1181,12 +1239,12 @@ a.ep:hover {
   padding-top: 6px;
 }
 .footer-nav a {
-  color: rgba(246, 242, 234, 0.7);
+  color: rgba(246, 239, 227, 0.7);
   font-size: 0.88rem;
   text-decoration: none;
   transition: color 0.25s;
 }
-.footer-nav a:hover { color: var(--bronze-2); }
+.footer-nav a:hover { color: var(--gold-2); }
 
 .footer-social { display: flex; gap: 10px; padding-top: 2px; }
 .footer-social a {
@@ -1194,11 +1252,11 @@ a.ep:hover {
   place-items: center;
   width: 42px;
   height: 42px;
-  border: 1px solid rgba(246, 242, 234, 0.18);
-  color: rgba(246, 242, 234, 0.8);
+  border: 1px solid rgba(246, 239, 227, 0.18);
+  color: rgba(246, 239, 227, 0.8);
   transition: border-color 0.25s, color 0.25s;
 }
-.footer-social a:hover { border-color: var(--bronze-2); color: var(--bronze-2); }
+.footer-social a:hover { border-color: var(--gold-2); color: var(--gold-2); }
 .footer-social svg { width: 18px; height: 18px; }
 
 .footer-bottom {
@@ -1208,7 +1266,7 @@ a.ep:hover {
   gap: 8px 24px;
   padding-top: 24px;
   font-size: 0.77rem;
-  color: rgba(246, 242, 234, 0.42);
+  color: rgba(246, 239, 227, 0.55);
   letter-spacing: 0.02em;
 }
 
@@ -1234,7 +1292,7 @@ a.ep:hover {
     justify-content: center;
     gap: 26px;
     padding: calc(var(--header-h) + 36px) var(--gutter) 48px;
-    background: var(--green-950);
+    background: var(--wine-950);
     transform: translateX(100%);
     visibility: hidden;
     transition: transform 0.45s var(--ease), visibility 0.45s;
@@ -1251,7 +1309,10 @@ a.ep:hover {
   .header-cta { margin: 10px 0 0; padding: 14px 28px; font-size: 1rem; }
 
   .section { padding: 92px 0; }
-  .hero { min-height: 0; padding: calc(var(--header-h) + 56px) 0 80px; }
+  .hero { min-height: 0; padding: calc(var(--header-h) + 56px) 0 104px; }
+  .hero-sun { width: 120px; height: 120px; bottom: 22px; }
+  .hero-ground { height: 46px; }
+  .hero-sheep { right: 58px; bottom: 44px; width: 56px; }
   .hero-grid { grid-template-columns: 1fr; gap: 56px; }
   .hero-photo { max-width: 100%; margin: 0; }
   .hero-photo::before { right: -10px; bottom: -10px; left: 10px; top: 10px; }

@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" fill="none" preserveAspectRatio="xMidYMid slice">
+  <!-- 2027 정미년 크림슨 하늘 — 골드 라인 원 · 별 · 십자 장식 -->
+  <g stroke="#c9a25c" stroke-width="1">
+    <!-- emblem rings (top right) -->
+    <g opacity=".42">
+      <circle cx="1100" cy="230" r="228"/>
+      <circle cx="1100" cy="230" r="296" stroke-dasharray="2 10"/>
+      <circle cx="1100" cy="230" r="4" fill="#e8c98a" stroke="none"/>
+    </g>
+    <!-- rings (bottom left) -->
+    <g opacity=".34">
+      <circle cx="170" cy="770" r="205"/>
+      <circle cx="170" cy="770" r="262" stroke-dasharray="2 9" opacity=".55"/>
+      <circle cx="170" cy="770" r="140" opacity=".6"/>
+    </g>
+    <!-- rings (bottom right) -->
+    <g opacity=".32">
+      <circle cx="1290" cy="715" r="122"/>
+      <circle cx="1290" cy="715" r="66" stroke-dasharray="2 8"/>
+    </g>
+    <g opacity=".3">
+      <path d="M1100 230 L1264 86" stroke-dasharray="2 8"/>
+      <path d="M0 620 Q 360 548 720 640 T 1440 600" opacity=".55"/>
+    </g>
+  </g>
+  <!-- crosses -->
+  <g stroke="#f1d7a0" stroke-width="1.1" stroke-linecap="round" opacity=".62">
+    <path d="M227 306h10M232 301v10"/>
+    <path d="M399.5 218h9.0M404 213.5v9.0"/>
+    <path d="M609 148h10M614 143v10"/>
+    <path d="M963 118h10M968 113v10"/>
+    <path d="M1283 262h10M1288 257v10"/>
+    <path d="M1357.5 524h9.0M1362 519.5v9.0"/>
+    <path d="M1147 646h10M1152 641v10"/>
+    <path d="M321.5 648h9.0M326 643.5v9.0"/>
+    <path d="M711.5 786h9.0M716 781.5v9.0"/>
+    <path d="M88 468h8M92 464v8"/>
+    <path d="M862 486h8M866 482v8"/>
+  </g>
+  <!-- sparkles -->
+  <g fill="#f6e3b8" opacity=".6">
+    <path d="M560 375L561.2 378.8L565 380L561.2 381.2L560 385L558.8 381.2L555 380L558.8 378.8Z"/>
+    <path d="M1260 416L1261.2 418.8L1264 420L1261.2 421.2L1260 424L1258.8 421.2L1256 420L1258.8 418.8Z"/>
+    <path d="M840 216L841.2 218.8L844 220L841.2 221.2L840 224L838.8 221.2L836 220L838.8 218.8Z"/>
+  </g>
+  <!-- stars -->
+  <g fill="#f6e3b8">
+    <circle cx="162.3" cy="418.2" r="0.8" opacity="0.66"/>
+    <circle cx="1136.6" cy="561.1" r="2.4" opacity="0.4"/>
+    <circle cx="264.4" cy="534.3" r="1.1" opacity="0.46"/>
+    <circle cx="876.1" cy="573.4" r="1.1" opacity="0.47"/>
+    <circle cx="370.7" cy="672.1" r="2" opacity="0.77"/>
+    <circle cx="613.6" cy="210" r="2" opacity="0.78"/>
+    <circle cx="1207.7" cy="840.9" r="1.3" opacity="0.55"/>
+    <circle cx="241.6" cy="707.6" r="1.1" opacity="0.8"/>
+    <circle cx="1130.4" cy="550.6" r="0.8" opacity="0.72"/>
+    <circle cx="1263.9" cy="768.6" r="0.8" opacity="0.48"/>
+    <circle cx="375.6" cy="94.8" r="2.4" opacity="0.53"/>
+    <circle cx="816.8" cy="679.3" r="1.1" opacity="0.62"/>
+    <circle cx="119.9" cy="580.3" r="1.6" opacity="0.71"/>
+    <circle cx="724" cy="68.3" r="1" opacity="0.42"/>
+    <circle cx="173.3" cy="528.6" r="2.4" opacity="0.58"/>
+    <circle cx="136.3" cy="33" r="2" opacity="0.37"/>
+    <circle cx="192.7" cy="408.4" r="1" opacity="0.32"/>
+    <circle cx="902.6" cy="569.1" r="1.6" opacity="0.46"/>
+    <circle cx="554.7" cy="434.4" r="1" opacity="0.75"/>
+    <circle cx="549.7" cy="172" r="1.3" opacity="0.45"/>
+    <circle cx="872.4" cy="433.6" r="2.4" opacity="0.44"/>
+    <circle cx="918.3" cy="527.9" r="1" opacity="0.42"/>
+    <circle cx="1071.7" cy="592.8" r="0.8" opacity="0.73"/>
+    <circle cx="452.6" cy="386.9" r="2" opacity="0.44"/>
+    <circle cx="1062.7" cy="127.6" r="1.1" opacity="0.69"/>
+    <circle cx="617.9" cy="845.4" r="1" opacity="0.81"/>
+    <circle cx="760.4" cy="753.8" r="1.6" opacity="0.78"/>
+    <circle cx="1065" cy="418.9" r="2" opacity="0.75"/>
+    <circle cx="422" cy="159.6" r="1.3" opacity="0.62"/>
+    <circle cx="300.3" cy="324.6" r="1.6" opacity="0.41"/>
+    <circle cx="562.4" cy="613.6" r="2.4" opacity="0.45"/>
+    <circle cx="1206" cy="98.7" r="1.1" opacity="0.53"/>
+    <circle cx="29.7" cy="43.5" r="2" opacity="0.38"/>
+    <circle cx="581.1" cy="523.4" r="1.1" opacity="0.61"/>
+    <circle cx="394.4" cy="360.7" r="2" opacity="0.35"/>
+    <circle cx="1378.5" cy="230.3" r="0.8" opacity="0.75"/>
+    <circle cx="1313" cy="477.2" r="1.1" opacity="0.66"/>
+    <circle cx="215.8" cy="552.1" r="2" opacity="0.85"/>
+    <circle cx="481" cy="377" r="2" opacity="0.77"/>
+    <circle cx="1005.1" cy="168.7" r="1.6" opacity="0.54"/>
+    <circle cx="1021.4" cy="300.1" r="1" opacity="0.72"/>
+    <circle cx="141.8" cy="419.9" r="2" opacity="0.43"/>
+    <circle cx="484.1" cy="97.5" r="1.3" opacity="0.61"/>
+    <circle cx="1123.1" cy="467.9" r="1.3" opacity="0.34"/>
+    <circle cx="355.6" cy="726.8" r="2" opacity="0.59"/>
+    <circle cx="92.4" cy="736" r="1" opacity="0.39"/>
+    <circle cx="695.4" cy="580.9" r="0.8" opacity="0.42"/>
+    <circle cx="1342.1" cy="583" r="1.6" opacity="0.83"/>
+  </g>
+</svg>
