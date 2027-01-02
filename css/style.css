@@ -2026,3 +2026,217 @@ a.ep:hover {
 @media (prefers-reduced-motion: reduce) {
   .art-media img, .art-card:hover .art-media img { transition: none; transform: none; }
 }
+
+/* ==========================================================================
+   URU SOLUTIONS — 2027 단장 (정미년 양 복원 · 슬로건 복원 · 골드 림라이트 · 위계 강화)
+   ========================================================================== */
+
+/* ---- Hero: 깊이감 · 엠블럼 존재감 ---- */
+.hero::before {
+  background:
+    radial-gradient(1200px 620px at 88% 106%, rgba(242, 160, 60, 0.48), rgba(224, 118, 42, 0.18) 44%, transparent 72%),
+    radial-gradient(1000px 700px at 6% -6%, rgba(143, 42, 36, 0.66), transparent 62%),
+    radial-gradient(900px 520px at 50% 122%, rgba(20, 4, 7, 0.55), transparent 72%),
+    linear-gradient(180deg, #1a0608 0%, #2b0b0f 30%, #3a0f14 58%, #52171b 84%, #6b1e1c 100%);
+}
+.hero h1 { text-shadow: 0 18px 46px rgba(0, 0, 0, 0.38); }
+.hero-slogan-en {
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  color: #f4d79c;
+}
+.hero-slogan-en::after {
+  content: "";
+  display: block;
+  width: 68px;
+  height: 1px;
+  margin-top: 14px;
+  background: linear-gradient(90deg, var(--gold-2), rgba(232, 201, 138, 0));
+}
+
+/* 3개 분야 정체성 — URU DESIGN 대표 문구를 히어로에서 가장 밝게 */
+.hero-ident {
+  max-width: 35rem;
+  margin: 0 0 22px;
+  border-top: 1px solid rgba(232, 201, 138, 0.34);
+  border-bottom: 1px solid rgba(232, 201, 138, 0.18);
+}
+.hero-ident-item {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  padding: 10px 2px;
+  border-bottom: 1px solid rgba(232, 201, 138, 0.1);
+}
+.hero-ident-item:last-child { border-bottom: 0; }
+.hero-ident-k {
+  flex: none;
+  min-width: 112px;
+  color: var(--gold-2);
+  font-family: var(--serif);
+  font-size: 0.84rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+}
+.hero-ident-v {
+  color: rgba(246, 239, 227, 0.86);
+  font-size: 0.95rem;
+  font-weight: 300;
+  letter-spacing: 0.01em;
+  word-break: keep-all;
+}
+.hero-ident-item--design { padding: 12px 2px 11px; }
+.hero-ident-item--design .hero-ident-k { color: var(--sun); }
+.hero-ident-item--design .hero-ident-v {
+  font-family: var(--serif);
+  font-size: 1.24rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: #ffe6b4;
+  background: linear-gradient(180deg, #fff4d8 0%, #f5c273 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.hero .hero-lead { margin-bottom: 30px; font-size: 0.98rem; line-height: 1.8; }
+.hero-meta li { max-width: 100%; }
+
+.hero-emblem::after {
+  inset: -18px;
+  border-color: var(--gold-2);
+  box-shadow: 0 0 34px rgba(243, 200, 126, 0.38), inset 0 0 22px rgba(243, 200, 126, 0.16);
+}
+.hero-emblem img {
+  box-shadow: 0 44px 90px rgba(0, 0, 0, 0.5), 0 0 90px rgba(242, 160, 60, 0.32);
+}
+.hero-sheep { right: 50px; bottom: 52px; width: 72px; opacity: 0.98; }
+@media (min-width: 941px) {
+  .hero-emblem { width: min(100%, 452px); }
+  .hero { padding-top: calc(var(--header-h) + 60px); padding-bottom: 76px; }
+}
+
+/* ---- 공통: 섹션 바탕 깊이 · 골드 헤어라인 ---- */
+.section--ivory { background-image: linear-gradient(180deg, #fbf7ee 0%, rgba(246, 239, 227, 0) 260px); }
+.section--paper { background-image: linear-gradient(180deg, #fffdf8 0%, rgba(252, 248, 241, 0) 260px); }
+.section--wine::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: radial-gradient(940px 440px at 50% 0%, rgba(242, 160, 60, 0.15), transparent 72%);
+}
+.section-head { position: relative; }
+.section-title { text-shadow: 0 1px 0 rgba(255, 255, 255, 0.5); }
+.section--wine .section-title, .contact .section-title { text-shadow: 0 2px 18px rgba(0, 0, 0, 0.35); }
+
+/* 시공 섹션 헤더의 대표 슬로건 */
+.section-slogan {
+  margin: 0 0 14px;
+  font-family: var(--serif);
+  font-size: clamp(1.45rem, 2.4vw, 1.95rem);
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+  color: var(--crimson);
+}
+.section-slogan::after {
+  content: "";
+  display: block;
+  width: 54px;
+  height: 2px;
+  margin-top: 12px;
+  background: linear-gradient(90deg, var(--gold), rgba(201, 162, 92, 0));
+}
+
+/* ---- Divisions: URU DESIGN 대표 문구 + 카드 림라이트 ---- */
+.division { overflow: hidden; }
+.division::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, var(--gold-2), rgba(232, 201, 138, 0) 86%);
+  opacity: 0.4;
+  transition: opacity 0.35s;
+}
+.division:hover::before { opacity: 1; }
+.division:hover { box-shadow: inset 0 0 0 1px rgba(232, 201, 138, 0.24), 0 24px 60px rgba(0, 0, 0, 0.32); }
+.division-slogan {
+  margin: 0 0 10px;
+  font-family: var(--serif);
+  font-size: 1.1rem;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: 0.01em;
+  color: #ffe3ad;
+}
+.division-slogan::before { content: "“"; margin-right: 1px; }
+.division-slogan::after { content: "”"; margin-left: 1px; }
+
+.design-title { font-size: clamp(1.6rem, 2.6vw, 2.05rem); text-shadow: 0 2px 18px rgba(0, 0, 0, 0.3); }
+.design-sub-lead {
+  margin: 0 0 12px;
+  font-family: var(--serif);
+  font-size: 1.04rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  color: var(--gold-2);
+}
+
+/* ---- 카드 호버 · 위계 ---- */
+.service:hover { box-shadow: inset 0 0 0 1px rgba(232, 201, 138, 0.16); }
+.service h3 { letter-spacing: 0.01em; }
+.story-card:hover { box-shadow: inset 0 0 44px rgba(201, 162, 92, 0.1); }
+.project-main::after { border-color: rgba(232, 201, 138, 0.5); }
+.project-body h3 { letter-spacing: -0.02em; }
+.arc-media { box-shadow: 0 14px 34px rgba(42, 18, 21, 0.1); }
+.arc-media::after { border-color: rgba(232, 201, 138, 0.42); }
+.art-media { box-shadow: 0 14px 34px rgba(42, 18, 21, 0.1); }
+
+/* ---- 문의 · 푸터 ---- */
+.contact-card:hover { box-shadow: 0 22px 50px rgba(0, 0, 0, 0.4); }
+.contact .section-title { letter-spacing: -0.02em; }
+.site-footer { position: relative; border-top: 0; }
+.site-footer::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 2px;
+  background: linear-gradient(90deg, rgba(201, 162, 92, 0) 0%, rgba(232, 201, 138, 0.72) 28%, rgba(246, 220, 168, 0.92) 50%, rgba(232, 201, 138, 0.72) 72%, rgba(201, 162, 92, 0) 100%);
+}
+.footer-logo-main { width: 120px; }
+.footer-sheep { width: 34px; opacity: 0.95; }
+.footer-slogan { color: var(--gold-2); font-weight: 500; }
+.footer-brand p { line-height: 1.8; }
+
+/* ---- Facts 주소 ---- */
+.fact-addr { display: inline-block; font-size: 0.9rem; line-height: 1.5; white-space: normal; }
+
+/* ---- 모션 최소화 ---- */
+@media (max-width: 600px) {
+  .hero-ident-item { flex-wrap: wrap; gap: 2px 12px; padding: 9px 2px; }
+  .hero-ident-k { min-width: 0; }
+  .hero-ident-item--design .hero-ident-v { font-size: 1.14rem; }
+  .hero-sheep { right: 42px; bottom: 44px; width: 58px; }
+  .section-slogan { margin-bottom: 10px; }
+}
+
+/* ---- Hero 100svh 정렬 (1440×900에서 분야·소재지 메타까지 한 화면에) ---- */
+@media (min-width: 941px) {
+  .hero { padding-top: calc(var(--header-h) + 38px); padding-bottom: 46px; }
+}
+.hero .hero-eyebrow { margin-bottom: 12px; }
+.hero-slogan-en { margin-bottom: 14px; }
+.hero-slogan-en::after { margin-top: 11px; }
+.hero h1 { margin-bottom: 22px; }
+.hero-ident { margin-bottom: 18px; }
+.hero-ident-item { padding: 8px 2px; }
+.hero-ident-item--design { padding: 10px 2px 9px; }
+.hero .hero-lead { margin-bottom: 24px; line-height: 1.75; }
+.hero-actions { margin-bottom: 30px; }
+.hero-meta { padding-top: 18px; }
