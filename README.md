@@ -41,7 +41,7 @@ uru_homepage/
 
 ## 페이지 섹션 구성 (index.html)
 
-1. **Hero** (`#top`) — 2027 URU SOLUTIONS 양 실루엣 엠블럼 + `We Make Solutions.` + `필요한 곳에, 필요한 해결책을.` + 3개 분야 정체성 밴드(URU DESIGN “공간의 본질을 단단하게 짓다”) + 일출 위 양 실루엣
+1. **Hero** (`#top`) — 2027 양 실루엣 엠블럼(골드 일출 위 양 1마리) + `We Make Solutions.` + `필요한 곳에, 필요한 해결책을.` + 3개 분야 정체성 밴드(URU DESIGN “공간의 본질을 단단하게 짓다”)
 2. **Ticker** — URU SOLUTIONS · URU DESIGN · URU AI · EDU · URU ART
 3. **Brand Story** (`#story`) — ‘우르’ 이름의 세 가지 뜻 + URU SOLUTIONS
 4. **Our Divisions** (`#divisions`) — 3개 분야 카드(URU DESIGN / URU AI · EDU / URU ART) + URU DESIGN 업종별 6가지 서비스
@@ -111,6 +111,8 @@ uru_homepage/
 - **양 실루엣 복원**: 원본 2027 램(`work_uru/make_2027_sheep.py` → `work/solutions2027/ram_art.py`)을 `build_emblem.py`·`build_channels.py` 에 넣어 엠블럼·프로필·유튜브 배너·티스토리 대문 4종과 홈페이지 히어로에 되살렸습니다. 히어로 우하단 일출 위 양(`.hero-sheep`)도 복원했습니다.
 - **대표 슬로건**: `URU DESIGN — “공간의 본질을 단단하게 짓다”` 를 히어로 정체성 밴드, `URU DESIGN` 분야 카드(`.division-slogan`), URU DESIGN 업종 블록 헤더(`.design-title`), 시공 섹션 헤더(`.section-slogan`), 푸터·OG·JSON-LD 에 배치했습니다.
 - **단장 CSS**: `style.css` 맨 아래 `2027 단장` 블록 — 히어로 깊이·엠블럼 골드 림라이트·섹션 골드 헤어라인·카드 호버·푸터 골드 라인. 히어로는 1440×900 한 화면에 메타까지 들어오도록 간격을 조였습니다.
+- **양은 디자인당 딱 1마리 (2027-01-02 2차 수정)**: 홈페이지 히어로는 엠블럼 안 골드 일출 위 양 1마리만 남기고 우하단 일출 위 양(`.hero-sheep`, 404 전용으로만 유지)은 제거했습니다. 유튜브 배너·티스토리 대문도 좌우 2마리 → 중앙 하단 태그라인·디비전 아래 골드 일출 위 1마리로 재생성했습니다(프로필·엠블럼도 1마리).
+- **헤더 `uru` 중복 제거 (2차 수정)**: 상단 헤더 브랜드는 `uru` 마크 옆에 `SOLUTIONS` 한 단어만 + 작은 `We Make Solutions.` — 엠블럼 캡션도 `SOLUTIONS · 2027 — We Make Solutions.` 로 정리했습니다.
 
 ## 히어로 원형 엠블럼
 
